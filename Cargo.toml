@@ -1,6 +1,6 @@
 [package]
 name = "atlas-143-highstead"
-version = "0.3.0"
+version = "0.4.0"
 edition = "2024"
 license = "MIT"
 description = "Sibling to CA-72: SPICE circuit-modeled Oberheim SEM ('Highstead CA-74') in Rust"
