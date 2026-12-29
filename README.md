@@ -1,10 +1,16 @@
 # atlas-143-highstead
 
-Sibling to CA-72: SPICE circuit-modeled Oberheim SEM ('Highstead CA-74') in Rust
+**Variable state** · Sweep a pair of detuned oscillators through a state-variable filter.
+
+![Atlas 143 Variable state CLAP editor with Pulse, Sweep, Notch and Resonance controls](docs/screenshot.png)
+
+[More in Bass and leads](https://github.com/offlineartisan/gedk-atlas#bass-and-leads) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [idlefoundry/highstead](https://github.com/idlefoundry/highstead) (Apache-2.0) as a real-time stereo CLAP plugin (Instrument / Synth) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Sibling to CA-72: SPICE circuit-modeled Oberheim SEM ('Highstead CA-74') in Rust
 
 ## Download (Linux & macOS CLAP)
 
